@@ -1,0 +1,15 @@
+{
+    "name": "my-assets",
+    "description": "Custom sprites",
+    "assetPack": true,
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "cat.ts"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj"
+}
