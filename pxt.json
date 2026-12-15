@@ -1,7 +1,6 @@
 {
     "name": "makecodeassets",
     "description": "Custom sprites",
-    "assetPack": true,
     "dependencies": {
         "device": "*"
     },
